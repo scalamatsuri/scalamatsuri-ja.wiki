@@ -1,0 +1,13 @@
+ScalaMatsuri wiki へようこそ! この wiki の目的は参加者やその同伴者が飲み、外食、交通、その他のアクティビティの打ち合わせをするためにあります。(scala.world wiki](https://github.com/propensive/scalaworld/wiki) を参考にしています)
+
+これは**あなた**のためのスペースなので、ご自由に編集して下さい。
+
+### 例: 2016-01-XX
+
+例えば:
+
+ - Ringo Starr ([@ringostarr](https://twitter.com/ringostarr/)) 今夜、どこそこで飲みにいきませんか?
+   - Paul McCartney: +1
+   - John Lennon: 私も。
+   - George Harrison : ありがとうございます。参加させて下さい。
+
