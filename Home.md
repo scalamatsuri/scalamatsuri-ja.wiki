@@ -11,3 +11,7 @@ ScalaMatsuri wiki へようこそ! この wiki の目的は参加者やその同
    - John Lennon: 私も。
    - George Harrison : ありがとうございます。参加させて下さい。
 
+### 2016-01-26
+
+- [英語版の方](https://github.com/scalamatsuri/scalamatsuri-en/wiki#2016-01-26)で Konrad Malawski ([@ktosopl](https://twitter.com/ktosopl)) さんがニセコへのスキーツアーを企画しています。Typesafe の Akka 開発者、Conductr 開発者とスキーしてみたい人は是非参加してみてください。
+
