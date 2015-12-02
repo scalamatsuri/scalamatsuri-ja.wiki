@@ -13,5 +13,6 @@ ScalaMatsuri wiki へようこそ! この wiki の目的は参加者やその同
 
 ### 2016-01-26
 
-- [英語版の方](https://github.com/scalamatsuri/scalamatsuri-en/wiki#2016-01-26)で Konrad Malawski ([@ktosopl](https://twitter.com/ktosopl)) さんがニセコへのスキーツアーを企画しています。Typesafe の Akka 開発者、Conductr 開発者とスキーしてみたい人は是非参加してみてください。
+- :ski: [英語版の方](https://github.com/scalamatsuri/scalamatsuri-en/wiki#2016-01-26)で Konrad Malawski ([@ktosopl](https://twitter.com/ktosopl)) さんがニセコへのスキーツアーを企画しています。Typesafe の Akka 開発者、Conductr 開発者とスキーしてみたい人は是非参加してみてください。
+  - Email me (Konrad) via ktoso@typesafe.com or twitter (ktosopl) if you'd like to come and join us. Costs are split evenly across who's coming, the estimate is around ~40.000 JPY.
 
